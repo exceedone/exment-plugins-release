@@ -1,0 +1,11 @@
+{
+    "format": "exment-plugin-release/1",
+    "uuid": "9eef3996-557e-4a1e-990d-9d5302fa35a8",
+    "name": "ExmentGroupware",
+    "version": "0.6.3",
+    "exment_requires": ">=7.2.0 <7.4",
+    "php_requires": ">=8.2",
+    "sha256": "13a6126969fb9f669f61c917412af39fd1f841481d4e2e6bfd4d44e6fdc77b88",
+    "size": 414697,
+    "released_at": "2026-12-04T16:52:08Z"
+}
