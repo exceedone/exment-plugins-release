@@ -1,0 +1,13 @@
+{
+    "format": "exment-plugin-release/1",
+    "uuid": "00da3e93-1a24-4f44-b993-d61367e43649",
+    "name": "ExmentPM",
+    "version": "1.15.0",
+    "exment_requires": ">=7.2.0 <7.4",
+    "php_requires": ">=8.2",
+    "sha256": "9a5f8f4124f7971c79d2b5883834ae05be18ea2c48b244313cb108a4753dd0b1",
+    "size": 2186199,
+    "released_at": "2026-12-14T08:00:28Z",
+    "key_id": "release-2026-1",
+    "signature": "W7OGlzyTZ8rcOSgFowNy18PkNsx4e5XSqfVtn7oLmTLg80meknTFFADYJos+kAStPQ5p9RGCMxMNV2l0NgKwAQ=="
+}
