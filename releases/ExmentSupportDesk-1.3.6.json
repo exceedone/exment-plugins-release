@@ -1,0 +1,11 @@
+{
+    "format": "exment-plugin-release/1",
+    "uuid": "ceff8ef5-fdda-471f-a30f-ab745c082d93",
+    "name": "ExmentSupportDesk",
+    "version": "1.3.6",
+    "exment_requires": ">=7.2.0 <9.0",
+    "php_requires": ">=8.2",
+    "sha256": "4a6d2a55c6c085d38fa0147c6ca7f6d115fe908b1db434f2fe15f1c59083dc76",
+    "size": 439988,
+    "released_at": "2026-12-14T16:17:32Z"
+}
