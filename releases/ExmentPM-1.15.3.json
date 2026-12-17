@@ -7,5 +7,7 @@
     "php_requires": ">=8.2",
     "sha256": "832dc00d3a59838644dac124059bb30c1e692efd53ce1cdad163778358b0bc46",
     "size": 2193153,
-    "released_at": "2026-12-17T04:17:23Z"
+    "released_at": "2026-12-17T04:17:23Z",
+    "key_id": "release-2026-1",
+    "signature": "wNoXkb7jWceHQla6b+dKrtMvD3EO+pHBGtkk3Ed9IoZAbOZCqXybZP+lHhfOWSBP25O7tgMYvLaMAsH1vicbCw=="
 }
