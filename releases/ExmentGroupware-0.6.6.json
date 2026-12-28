@@ -10,5 +10,7 @@
     "released_at": "2026-12-28T00:09:35Z",
     "security": true,
     "security_note": "values of encrypted columns are shown masked on the plugin's pages and in its notices (please update Exment to 7.3.22 too)",
-    "security_min": "0.6.6"
+    "security_min": "0.6.6",
+    "key_id": "release-2026-1",
+    "signature": "FDRW5mK1auVW/e08jqzfUMoWNGjUmSC6Y24RUgQtYwCJbJpRyL6m29CtjQHEfzMVAFx+OffczyeTH6bWBE3iDA=="
 }
