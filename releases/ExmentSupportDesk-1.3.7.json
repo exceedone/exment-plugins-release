@@ -1,0 +1,16 @@
+{
+    "format": "exment-plugin-release/1",
+    "uuid": "ceff8ef5-fdda-471f-a30f-ab745c082d93",
+    "name": "ExmentSupportDesk",
+    "version": "1.3.7",
+    "exment_requires": ">=7.2.0 <9.0",
+    "php_requires": ">=8.2",
+    "sha256": "a49669dbf25b8c8b098bfbe91c76670045fb57a3bcc9d86c1e7ca89973a81cf9",
+    "size": 444519,
+    "released_at": "2026-12-28T00:09:33Z",
+    "security": true,
+    "security_note": "values of encrypted columns are shown masked on the plugin's pages and in its notices (please update Exment to 7.3.22 too)",
+    "security_min": "1.3.7",
+    "key_id": "release-2026-1",
+    "signature": "uGgaa89KZB8jscp/Ct77pw+TkpWcVhPr64nJ4YDeJ/y6n8tkasElvZ2zYk3A081m2nSsIRI8fEuEbmSTSpP5AA=="
+}
